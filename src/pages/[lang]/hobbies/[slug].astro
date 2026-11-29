@@ -4,6 +4,7 @@
 import { render } from 'astro:content';
 import { Image } from 'astro:assets';
 import Base from '../../../layouts/Base.astro';
+import Lightbox from '../../../components/Lightbox.astro';
 import { langCodes, type Lang } from '../../../site.config';
 import { useTranslations } from '../../../i18n/ui';
 import { getPage, getHobbyPosts, splitId, findTranslations, formatDate } from '../../../lib/content';
@@ -56,4 +57,5 @@ const section = page.data.sections?.find((s) => s.id === data.hobby);
 
     <p class="back"><a href={href(`/${lang}/hobbies/`)}>{t('hobbies.back')}</a></p>
   </article>
+  <Lightbox lang={lang} />
 </Base>

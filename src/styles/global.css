@@ -505,15 +505,7 @@ img {
   margin-block: 2rem;
 }
 
-.gallery p {
-  margin: 0;
-}
-
 .gallery img {
-  display: block;
-  width: 100%;
-  height: 100%;
-  margin: 0;
   object-fit: cover;
 }
 
@@ -523,6 +515,110 @@ img {
 .gallery--2 img { aspect-ratio: 2 / 3; }
 /* 9fr + 4fr: larguras proporcionais a 3:2 e 2:3, então as alturas batem */
 .gallery--pair { grid-template-columns: 9fr 4fr; }
+.gallery--pair figure:first-child img { aspect-ratio: 3 / 2; }
+.gallery--pair figure:last-child img { aspect-ratio: 2 / 3; }
+
+/* Foto com legenda: <figure> ... <figcaption>Legenda</figcaption></figure> */
+.prose figure {
+  margin: 2rem 0;
+}
+
+.gallery figure {
+  margin: 0;
+}
+
+.prose figure p {
+  margin: 0;
+}
+
+.prose figure img {
+  display: block;
+  width: 100%;
+  margin: 0;
+}
+
+.prose figcaption {
+  margin-top: 0.4rem;
+  color: var(--ink-soft);
+  font-family: var(--font-sans);
+  font-size: 0.8125rem;
+}
+
+/* Foto que abre em tamanho grande ao clicar (ver Lightbox.astro) */
+.prose a[href^='/fotos/'] {
+  display: block;
+  cursor: zoom-in;
+}
+
+.prose a[href^='/fotos/']:hover img {
+  opacity: 0.9;
+}
+
+.photo-hint {
+  color: var(--ink-soft);
+  font-family: var(--font-sans);
+  font-size: 0.875rem;
+}
+
+.lightbox {
+  width: 100vw;
+  max-width: none;
+  height: 100dvh;
+  max-height: none;
+  margin: 0;
+  padding: clamp(0.75rem, 3vw, 2rem);
+  border: 0;
+  background: rgb(20 20 19 / 0.94);
+  color: var(--paper);
+}
+
+.lightbox::backdrop {
+  background: transparent;
+}
+
+.lightbox[open] {
+  display: grid;
+  place-items: center;
+}
+
+.lightbox figure {
+  display: grid;
+  justify-items: center;
+  gap: 0.6rem;
+  max-height: 100%;
+  margin: 0;
+}
+
+.lightbox img {
+  max-width: 100%;
+  max-height: calc(100dvh - 6rem);
+  object-fit: contain;
+  border-radius: 0.25rem;
+}
+
+.lightbox figcaption {
+  font-family: var(--font-sans);
+  font-size: 0.875rem;
+  text-align: center;
+}
+
+.lightbox__original {
+  margin-left: 0.75rem;
+  color: var(--paper);
+}
+
+.lightbox__close {
+  position: absolute;
+  top: 0.5rem;
+  right: 0.75rem;
+  padding: 0.25rem 0.6rem;
+  border: 0;
+  background: none;
+  color: var(--paper);
+  font-size: 2rem;
+  line-height: 1;
+  cursor: pointer;
+}
 
 @media (max-width: 30rem) {
   .gallery--3 { grid-template-columns: 1fr 1fr; }

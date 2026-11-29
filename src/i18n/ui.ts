@@ -36,6 +36,9 @@ export const ui = {
     'blog.back': 'Todos os artigos',
 
     'hobbies.back': 'Todos os hobbies',
+    'photo.viewer': 'Foto ampliada',
+    'photo.close': 'Fechar',
+    'photo.original': 'Abrir o arquivo original',
 
     'cv.download': 'Baixar o CV em PDF',
 
@@ -72,6 +75,9 @@ export const ui = {
     'blog.back': 'Tous les articles',
 
     'hobbies.back': 'Tous les loisirs',
+    'photo.viewer': 'Photo agrandie',
+    'photo.close': 'Fermer',
+    'photo.original': 'Ouvrir le fichier original',
 
     'cv.download': 'Télécharger le CV en PDF',
 
@@ -108,6 +114,9 @@ export const ui = {
     'blog.back': 'All articles',
 
     'hobbies.back': 'All hobbies',
+    'photo.viewer': 'Enlarged photo',
+    'photo.close': 'Close',
+    'photo.original': 'Open the original file',
 
     'cv.download': 'Download CV as PDF',
 

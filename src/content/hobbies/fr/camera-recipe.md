@@ -10,13 +10,30 @@ Récemment, j’ai commencé à regarder beaucoup de vidéos courtes sur la phot
 
 De vidéo en vidéo, j’ai commencé à m’intéresser à ce qu’on appelle les *recipes* (recettes). L’idée, c’est que tu prends la photo, avec le téléphone ou avec l’appareil, et il suffit d’appliquer cette *« recette »*. Les appareils Fujifilm ont même une molette pour choisir les simulations de film, créées par Fuji elle-même et déjà présentes dans l’appareil ; les recettes sont des combinaisons de ces réglages, souvent faites par les utilisateurs eux-mêmes. En réalité, Fujifilm a toute cette idée de **simulation de film**. Le principe : simuler la photo argentique des vieux appareils sur des appareils numériques modernes, en gardant un style plus vintage sans perdre la praticité et les outils des appareils actuels, et en laissant presque tout prêt pour que l’utilisateur n’ait qu’à déclencher. Bref, pour qui ne veut pas se compliquer la vie et veut de très bons résultats, c’est un investissement qui vaut le coup, mais le plus proche que j’en ai eu à l’époque, c’était de télécharger une application, *Dazz Cam*, qui avait des simulations d’appareils analogiques et qui m’a permis de prendre quelques photos que j’ai même trouvées sympas :
 
+<p class="photo-hint">Clique sur une photo pour l’agrandir en haute résolution.</p>
+
 <div class="gallery gallery--3">
 
-![La tour Eiffel vue d’en bas, sur un ciel bleu, avec un effet pellicule de Dazz Cam](../_images/camera-recipe/dazzcam-torre-eiffel.jpg)
+<figure>
 
-![Tour à horloge en briques rouges à Lille, sur un ciel bleu](../_images/camera-recipe/dazzcam-beffroi-lille.jpg)
+[![La tour Eiffel vue d’en bas, sur un ciel bleu, avec un effet pellicule de Dazz Cam](../_images/camera-recipe/dazzcam-torre-eiffel.jpg)](/fotos/camera-recipe/dazzcam-torre-eiffel.jpg)
 
-![Vélo garé sur l’herbe d’un parc, à l’ombre des arbres, avec des gens assis près d’un lac](../_images/camera-recipe/dazzcam-bicicleta.jpg)
+<figcaption>La tour Eiffel, Paris</figcaption>
+</figure>
+
+<figure>
+
+[![Tour à horloge en briques rouges à Lille, sur un ciel bleu](../_images/camera-recipe/dazzcam-beffroi-lille.jpg)](/fotos/camera-recipe/dazzcam-beffroi-lille.jpg)
+
+<figcaption>Beffroi à Lille</figcaption>
+</figure>
+
+<figure>
+
+[![Vélo garé sur l’herbe d’un parc, à l’ombre des arbres, avec des gens assis près d’un lac](../_images/camera-recipe/dazzcam-bicicleta.jpg)](/fotos/camera-recipe/dazzcam-bicicleta.jpg)
+
+<figcaption>Parc au bord du lac</figcaption>
+</figure>
 
 </div>
 
@@ -26,13 +43,28 @@ Partant de là, je suis parti à la recherche d’un appareil Fujifilm, les yeux
 
 Au début, c’était difficile. Je ne connaissais rien à la photo, d’autant que je pensais qu’il suffirait de déclencher et c’est tout, mais je me suis rendu compte que je devais apprendre l’exposition, l’ISO, l’ouverture et tout le reste. La première chose que j’ai faite, c’est imprimer le manuel de l’appareil ; je l’ai lu et relu je ne sais combien de fois et j’ai appris toutes les fonctions, comment l’utiliser en mode manuel, etc. Aujourd’hui, je l’utilise en mode S (priorité à la vitesse), où je règle seulement la vitesse d’obturation et l’appareil fait le reste. Avant, je doutais de ce petit appareil de 24 Mpx, mais il fait largement l’affaire. J’ai déjà fait de nombreux voyages avec lui et j’ai pris quelques photos que j’aime beaucoup :
 
-![Le Parlement de Budapest éclairé par la lumière de fin d’après-midi, avec un bateau sur le Danube](../_images/camera-recipe/budapeste-parlamento.jpg)
+<figure>
+
+[![Le Parlement de Budapest éclairé par la lumière de fin d’après-midi, avec un bateau sur le Danube](../_images/camera-recipe/budapeste-parlamento.jpg)](/fotos/camera-recipe/budapeste-parlamento.jpg)
+
+<figcaption>Le Parlement, Budapest</figcaption>
+</figure>
 
 <div class="gallery gallery--pair">
 
-![Coucher de soleil rose sur la mer en Croatie, avec la lune dans le ciel et un bateau en silhouette](../_images/camera-recipe/croacia-por-do-sol.jpg)
+<figure>
 
-![Plage de galets blancs à Split, pleine de monde et de parasols, avec une eau turquoise](../_images/camera-recipe/split-praia.jpg)
+[![Coucher de soleil rose sur la mer en Croatie, avec la lune dans le ciel et un bateau en silhouette](../_images/camera-recipe/croacia-por-do-sol.jpg)](/fotos/camera-recipe/croacia-por-do-sol.jpg)
+
+<figcaption>Coucher de soleil en Croatie</figcaption>
+</figure>
+
+<figure>
+
+[![Plage de galets blancs à Split, pleine de monde et de parasols, avec une eau turquoise](../_images/camera-recipe/split-praia.jpg)](/fotos/camera-recipe/split-praia.jpg)
+
+<figcaption>Plage à Split</figcaption>
+</figure>
 
 </div>
 
@@ -42,13 +74,33 @@ Alors, au bout du compte, je suis très content d’avoir acheté mon appareil. 
 
 <div class="gallery gallery--2">
 
-![Ruelle étroite à Prague, avec des lanternes anciennes et une guirlande d’ampoules, qui s’ouvre sur une colline d’arbres d’automne](../_images/camera-recipe/praga-beco.jpg)
+<figure>
 
-![Tramway historique rouge numéro 42 sur une place de Prague, avec un tramway moderne derrière](../_images/camera-recipe/praga-bonde.jpg)
+[![Ruelle étroite à Prague, avec des lanternes anciennes et une guirlande d’ampoules, qui s’ouvre sur une colline d’arbres d’automne](../_images/camera-recipe/praga-beco.jpg)](/fotos/camera-recipe/praga-beco.jpg)
 
-![Bâtiment en pierre à côté d’un arbre jaune d’automne, sous un ciel bleu, à Prague](../_images/camera-recipe/praga-castelo.jpg)
+<figcaption>Ruelle à Prague</figcaption>
+</figure>
 
-![Homme qui fait des bulles de savon géantes sur une place de Wrocław, avec des enfants qui courent autour](../_images/camera-recipe/wroclaw-bolhas.jpg)
+<figure>
+
+[![Tramway historique rouge numéro 42 sur une place de Prague, avec un tramway moderne derrière](../_images/camera-recipe/praga-bonde.jpg)](/fotos/camera-recipe/praga-bonde.jpg)
+
+<figcaption>Tramway historique, Prague</figcaption>
+</figure>
+
+<figure>
+
+[![Bâtiment en pierre à côté d’un arbre jaune d’automne, sous un ciel bleu, à Prague](../_images/camera-recipe/praga-castelo.jpg)](/fotos/camera-recipe/praga-castelo.jpg)
+
+<figcaption>Château de Prague</figcaption>
+</figure>
+
+<figure>
+
+[![Homme qui fait des bulles de savon géantes sur une place de Wrocław, avec des enfants qui courent autour](../_images/camera-recipe/wroclaw-bolhas.jpg)](/fotos/camera-recipe/wroclaw-bolhas.jpg)
+
+<figcaption>Bulles de savon à Wrocław</figcaption>
+</figure>
 
 </div>
 

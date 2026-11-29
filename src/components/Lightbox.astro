@@ -1,0 +1,50 @@
+---
+// VISUALIZADOR DE FOTOS (lightbox). Ao clicar numa foto do texto que tenha
+// link para /fotos/..., abre a foto grande por cima da página, com a legenda
+// e um link para o arquivo original. Esc, clique ou o botão × fecham.
+// No Markdown: [![descrição](../_images/foto.jpg)](/fotos/pasta/foto.jpg)
+// O arquivo em alta resolução fica em public/fotos/pasta/foto.jpg.
+import { useTranslations } from '../i18n/ui';
+import type { Lang } from '../site.config';
+
+const t = useTranslations(Astro.props.lang as Lang);
+---
+
+<dialog class="lightbox" aria-label={t('photo.viewer')}>
+  <button class="lightbox__close" type="button" aria-label={t('photo.close')}>×</button>
+  <figure>
+    <img alt="" />
+    <figcaption>
+      <span class="lightbox__caption"></span>
+      <a class="lightbox__original" target="_blank" rel="noopener">{t('photo.original')} ↗</a>
+    </figcaption>
+  </figure>
+</dialog>
+
+<script>
+  const dialog = document.querySelector<HTMLDialogElement>('.lightbox')!;
+  const big = dialog.querySelector('img')!;
+  const caption = dialog.querySelector('.lightbox__caption')!;
+  const original = dialog.querySelector<HTMLAnchorElement>('.lightbox__original')!;
+
+  document.querySelectorAll<HTMLAnchorElement>('.prose a[href^="/fotos/"]').forEach((link) => {
+    link.addEventListener('click', (event) => {
+      event.preventDefault();
+      const thumb = link.querySelector('img');
+      // Mostra logo a versão leve e troca pela alta resolução quando carregar
+      big.src = thumb?.currentSrc || link.href;
+      big.alt = thumb?.alt ?? '';
+      const full = new Image();
+      full.onload = () => { if (dialog.open) big.src = link.href; };
+      full.src = link.href;
+      caption.textContent = link.closest('figure')?.querySelector('figcaption')?.textContent ?? '';
+      original.href = link.href;
+      dialog.showModal();
+    });
+  });
+
+  // Fecha com clique em qualquer lugar, menos no link do original
+  dialog.addEventListener('click', (event) => {
+    if (!(event.target as Element).closest('.lightbox__original')) dialog.close();
+  });
+</script>

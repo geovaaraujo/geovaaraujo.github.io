@@ -10,13 +10,30 @@ Recentemente eu comecei a ver muitos vídeos curtos no Instagram sobre fotografi
 
 Vídeo vai, vídeo vem, eu comecei a me interessar pelas chamadas *recipes*. A ideia é que você tira a foto, seja no celular ou na câmera, e basta aplicar essa *“receita”*. As câmeras da Fujifilm têm até um botão seletor de simulações de filme, criadas pela própria Fuji e que já vêm com a câmera; as recipes são combinações desses ajustes, muitas feitas pelos próprios usuários. Na realidade, a Fujifilm tem toda essa ideia de **Simulação de Filme**. O ponto é: simular a fotografia analógica das câmeras antigas em câmeras digitais modernas, mantendo o estilo mais vintage sem perder a praticidade e as ferramentas das câmeras atuais, e deixando quase tudo pronto pro usuário só clicar. Enfim, pra quem não quer ter muito trabalho tirando foto e quer ter ótimos resultados, é um investimento com bastante retorno, mas o mais próximo que eu cheguei disso na época foi baixar um aplicativo, o *Dazz Cam*, que tinha simulações de câmeras analógicas que me permitiram tirar algumas fotos que eu até achei legais:
 
+<p class="photo-hint">Clique numa foto para vê-la ampliada, em alta resolução.</p>
+
 <div class="gallery gallery--3">
 
-![Torre Eiffel vista de baixo, contra um céu azul, com efeito de filme do Dazz Cam](../_images/camera-recipe/dazzcam-torre-eiffel.jpg)
+<figure>
 
-![Torre do relógio de tijolos vermelhos em Lille, contra um céu azul](../_images/camera-recipe/dazzcam-beffroi-lille.jpg)
+[![Torre Eiffel vista de baixo, contra um céu azul, com efeito de filme do Dazz Cam](../_images/camera-recipe/dazzcam-torre-eiffel.jpg)](/fotos/camera-recipe/dazzcam-torre-eiffel.jpg)
 
-![Bicicleta parada na grama de um parque, à sombra das árvores, com pessoas sentadas perto de um lago](../_images/camera-recipe/dazzcam-bicicleta.jpg)
+<figcaption>Torre Eiffel, Paris</figcaption>
+</figure>
+
+<figure>
+
+[![Torre do relógio de tijolos vermelhos em Lille, contra um céu azul](../_images/camera-recipe/dazzcam-beffroi-lille.jpg)](/fotos/camera-recipe/dazzcam-beffroi-lille.jpg)
+
+<figcaption>Beffroi em Lille</figcaption>
+</figure>
+
+<figure>
+
+[![Bicicleta parada na grama de um parque, à sombra das árvores, com pessoas sentadas perto de um lago](../_images/camera-recipe/dazzcam-bicicleta.jpg)](/fotos/camera-recipe/dazzcam-bicicleta.jpg)
+
+<figcaption>Parque à beira do lago</figcaption>
+</figure>
 
 </div>
 
@@ -26,13 +43,28 @@ Partindo dessa premissa, eu fui atrás de uma câmera da Fujifilm cegamente. Eu 
 
 No começo foi difícil. Eu não sabia nada sobre fotografia, até porque eu pensei que ia ser só clicar e tchau, mas aí me toquei que eu tinha que começar a aprender sobre exposição, ISO, abertura e todo o resto. A primeira coisa que eu fiz foi imprimir o manual da câmera; li e reli um montão de vezes e aprendi todas as funções, aprendi como usar no modo manual etc. Hoje em dia, eu uso ela no modo S (prioridade de velocidade), em que eu só configuro a velocidade de obturação e a câmera faz o resto. Antes eu duvidava do poder dessa camerazinha de 24 MP, mas ela dá mais que pro gasto. Eu já fiz inúmeras viagens com ela e já tirei algumas fotos que eu gostei bastante:
 
-![Parlamento de Budapeste iluminado pelo fim de tarde, com um barco passando no Danúbio](../_images/camera-recipe/budapeste-parlamento.jpg)
+<figure>
+
+[![Parlamento de Budapeste iluminado pelo fim de tarde, com um barco passando no Danúbio](../_images/camera-recipe/budapeste-parlamento.jpg)](/fotos/camera-recipe/budapeste-parlamento.jpg)
+
+<figcaption>Parlamento, Budapeste</figcaption>
+</figure>
 
 <div class="gallery gallery--pair">
 
-![Pôr do sol rosado sobre o mar na Croácia, com a lua no céu e um barco em silhueta](../_images/camera-recipe/croacia-por-do-sol.jpg)
+<figure>
 
-![Praia de pedrinhas brancas em Split, cheia de gente e guarda-sóis, com a água azul-turquesa](../_images/camera-recipe/split-praia.jpg)
+[![Pôr do sol rosado sobre o mar na Croácia, com a lua no céu e um barco em silhueta](../_images/camera-recipe/croacia-por-do-sol.jpg)](/fotos/camera-recipe/croacia-por-do-sol.jpg)
+
+<figcaption>Pôr do sol na Croácia</figcaption>
+</figure>
+
+<figure>
+
+[![Praia de pedrinhas brancas em Split, cheia de gente e guarda-sóis, com a água azul-turquesa](../_images/camera-recipe/split-praia.jpg)](/fotos/camera-recipe/split-praia.jpg)
+
+<figcaption>Praia em Split</figcaption>
+</figure>
 
 </div>
 
@@ -42,13 +74,33 @@ Então, no fim das contas, eu gostei muito de ter comprado minha câmera. Já ap
 
 <div class="gallery gallery--2">
 
-![Beco estreito em Praga, com lanternas antigas e um varal de lâmpadas, abrindo para um morro de árvores de outono](../_images/camera-recipe/praga-beco.jpg)
+<figure>
 
-![Bonde histórico vermelho número 42 numa praça de Praga, com um bonde moderno atrás](../_images/camera-recipe/praga-bonde.jpg)
+[![Beco estreito em Praga, com lanternas antigas e um varal de lâmpadas, abrindo para um morro de árvores de outono](../_images/camera-recipe/praga-beco.jpg)](/fotos/camera-recipe/praga-beco.jpg)
 
-![Prédio de pedra com uma árvore amarela de outono ao lado, sob um céu azul, em Praga](../_images/camera-recipe/praga-castelo.jpg)
+<figcaption>Beco em Praga</figcaption>
+</figure>
 
-![Homem fazendo bolhas de sabão gigantes numa praça de Wrocław, com crianças correndo em volta](../_images/camera-recipe/wroclaw-bolhas.jpg)
+<figure>
+
+[![Bonde histórico vermelho número 42 numa praça de Praga, com um bonde moderno atrás](../_images/camera-recipe/praga-bonde.jpg)](/fotos/camera-recipe/praga-bonde.jpg)
+
+<figcaption>Bonde histórico, Praga</figcaption>
+</figure>
+
+<figure>
+
+[![Prédio de pedra com uma árvore amarela de outono ao lado, sob um céu azul, em Praga](../_images/camera-recipe/praga-castelo.jpg)](/fotos/camera-recipe/praga-castelo.jpg)
+
+<figcaption>Castelo de Praga</figcaption>
+</figure>
+
+<figure>
+
+[![Homem fazendo bolhas de sabão gigantes numa praça de Wrocław, com crianças correndo em volta](../_images/camera-recipe/wroclaw-bolhas.jpg)](/fotos/camera-recipe/wroclaw-bolhas.jpg)
+
+<figcaption>Bolhas de sabão em Wrocław</figcaption>
+</figure>
 
 </div>
 

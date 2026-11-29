@@ -80,6 +80,14 @@ Endereço final: https://geovaaraujo.github.io (repositório público `geovaarau
   Música (MPB) e Esportes (karatê, natação, corrida, academia), numa página com seções; cada
   seção lista os artigos de `src/content/hobbies/<língua>/` (campo `hobby`). Ainda sem artigos.
   Interesses do CV do site alinhados; o CV em PDF (Overleaf) ainda cita cultura japonesa.
+- 29/11: primeiro artigo de hobby publicado nas 3 línguas: `src/content/hobbies/<língua>/camera-recipe.md`
+  (fotografia, X-T100 e recipe Classic Chrome, 10 fotos). Eu escrevo; o Claude só corrige gramática e
+  manda sugestões de concordância/sentido para eu aprovar. Estilos novos em `global.css`: `.gallery`
+  (`--3`, `--2`, `--pair`), `.table-wrap` + tabelas, `.signoff`. O texto da seção Fotografia
+  (`pages/<língua>/hobbies.md`) ainda é provisório.
+- 29/11: fotos dos artigos abrem ampliadas ao clicar (`src/components/Lightbox.astro`, só nos artigos de hobby).
+  Originais em `public/fotos/<pasta>/` (resolução cheia, sem EXIF); no Markdown a imagem leva link para eles.
+  Legendas com `<figure>`/`<figcaption>`. Legenda da bicicleta ("Parque à beira do lago") é genérica.
 
 ## Plano (3 sessões de 2h por semana; detalhes de cada sessão no meu Google Agenda)
 
