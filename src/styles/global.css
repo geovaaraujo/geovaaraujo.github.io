@@ -258,7 +258,8 @@ img {
   letter-spacing: -0.04em;
 }
 
-/* A onda: sinal quadrado (o digital) que vira senoide (a energia).
+/* A assinatura: resposta ao degrau de um sistema controlado.
+   .wave__ref = a referência (linha fina), .wave__out = a saída (terracota).
    O desenho está em src/components/Wave.astro. */
 .wave {
   display: block;
@@ -269,17 +270,31 @@ img {
 
 .wave path {
   fill: none;
-  stroke: var(--accent);
-  stroke-width: 1.75;
   stroke-linejoin: round;
   stroke-dasharray: 1;
   stroke-dashoffset: 0;
 }
 
-/* A onda se desenha uma vez quando a página abre */
+.wave__ref {
+  stroke: var(--ink-soft);
+  stroke-width: 1;
+  opacity: 0.45;
+}
+
+.wave__out {
+  stroke: var(--accent);
+  stroke-width: 1.75;
+}
+
+/* Os dois traços se desenham uma vez quando a página abre, como num
+   osciloscópio; a saída sai um instante depois da referência. */
 @media (prefers-reduced-motion: no-preference) {
   .wave path {
     animation: draw 2.4s cubic-bezier(0.3, 0.6, 0.3, 1) both;
+  }
+
+  .wave__out {
+    animation-delay: 0.15s;
   }
 }
 

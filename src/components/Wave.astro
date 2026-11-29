@@ -1,28 +1,48 @@
 ---
-// A "assinatura" visual do site: uma onda quadrada (sinal digital, PWM)
-// que vira uma senoide (energia). É um desenho SVG gerado por este código.
-// Para mudar a cor ou a espessura, veja ".wave" em src/styles/global.css.
+// A "assinatura" visual do site: a resposta ao degrau de um sistema controlado.
+// Uma referência (linha fina) muda em degrau e a saída (linha terracota) a segue
+// como um sistema de 2ª ordem: sobe, passa um pouco do valor (sobressinal) e
+// estabiliza. Depois a referência desce e a saída acompanha de novo.
+// É um desenho SVG gerado por este código; cor e espessura em ".wave" no global.css.
+//
+// Para mexer no comportamento, os parâmetros são os de controle mesmo:
+//   zeta  = amortecimento (menor → mais sobressinal e oscilação; 0.3 a 0.7 fica bom)
+//   wn    = frequência natural (maior → resposta mais rápida)
+//   steps = onde a referência muda (posição x no desenho, de 0 a 1200)
 
-const mid = 24; // linha central (o desenho tem 48 de altura)
-const amp = 16; // amplitude
+const low = 38; // nível baixo (o desenho tem 48 de altura; y cresce para baixo)
+const high = 18; // nível alto
+const zeta = 0.3;
+const wn = 0.06;
+const steps = [60, 420]; // sobe em x=60, desce em x=420
+const width = 1200;
 
-// 1) Onda quadrada: 3 períodos de 60 unidades.
-//    O último degrau desce só até a linha central, para emendar na senoide.
-let d = `M0 ${mid + amp}`;
-for (let i = 0; i < 3; i++) {
-  const x = i * 60;
-  const end = i < 2 ? mid + amp : mid;
-  d += ` H${x + 30} V${mid - amp} H${x + 60} V${end}`;
-}
+// Resposta ao degrau unitário de um sistema de 2ª ordem subamortecido
+const wd = wn * Math.sqrt(1 - zeta * zeta);
+const phi = Math.acos(zeta);
+const unitStep = (t: number) =>
+  t <= 0 ? 0 : 1 - (Math.exp(-zeta * wn * t) / Math.sqrt(1 - zeta * zeta)) * Math.sin(wd * t + phi);
 
-// 2) Senoide: meias-ondas de 45 unidades até o fim do desenho
-const start = 195;
-d += ` H${start} Q${start + 22.5} ${mid - 2 * amp} ${start + 45} ${mid}`;
-for (let x = start + 90; x <= 1200 + 45; x += 45) {
-  d += ` T${x} ${mid}`;
+// Referência: alterna baixo → alto → baixo a cada degrau
+const level = (i: number) => (i % 2 === 0 ? low : high);
+let ref = `M0 ${low}`;
+steps.forEach((x, i) => {
+  ref += ` H${x} V${level(i + 1)}`;
+});
+ref += ` H${width}`;
+
+// Saída: soma das respostas a cada degrau (sistema linear)
+let out = '';
+for (let x = 0; x <= width; x += 4) {
+  let y = low;
+  steps.forEach((s, i) => {
+    y += (level(i + 1) - level(i)) * unitStep(x - s);
+  });
+  out += `${x === 0 ? 'M' : 'L'}${x} ${y.toFixed(2)} `;
 }
 ---
 
-<svg class="wave" viewBox="0 0 1200 48" preserveAspectRatio="xMinYMid slice" aria-hidden="true">
-  <path d={d} pathLength="1"></path>
+<svg class="wave" viewBox={`0 0 ${width} 48`} preserveAspectRatio="xMinYMid slice" aria-hidden="true">
+  <path class="wave__ref" d={ref} pathLength="1"></path>
+  <path class="wave__out" d={out.trim()} pathLength="1"></path>
 </svg>

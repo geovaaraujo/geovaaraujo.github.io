@@ -25,8 +25,9 @@ Endereço final: https://geovaaraujo.github.io (repositório público `geovaarau
   que aparece sozinho se existir `public/cv/cv-<língua>.pdf`. O CV original em LaTeX
   (modelo FortySecondsCV) fica fora deste repositório.
 - Visual: fundo marfim `#faf9f5`, texto `#141413`, destaque terracota `#c6613f`.
-  Albert Sans nos títulos, Source Serif 4 no texto. Assinatura visual: a onda quadrada
-  que vira senoide (`src/components/Wave.astro`). Todo o CSS em `src/styles/global.css`.
+  Albert Sans nos títulos, Source Serif 4 no texto. Assinatura visual: resposta ao degrau
+  de um sistema de 2ª ordem, referência fina + saída terracota (`src/components/Wave.astro`; trocada em 29/11,
+  antes era onda quadrada → senoide). Todo o CSS em `src/styles/global.css`.
 - Rascunhos (`draft: true`) aparecem em `npm run dev`, nunca no site publicado.
 - Traduções de um projeto ou artigo usam o MESMO nome de arquivo nas pastas de cada língua.
 - Telefone e data de nascimento não aparecem no site. E-mail só se eu preencher em `src/site.config.ts`.
@@ -97,6 +98,11 @@ Endereço final: https://geovaaraujo.github.io (repositório público `geovaarau
 - 29/11: "Hobbies" virou "Passatempos" em PT (menu, título, link; endereço continua /hobbies/). CVs EN V5 e FR V5
   no Overleaf: cultura japonesa trocada por fotografia, esportes atualizados, "École" e "en 1re année"
   corrigidos no FR; PDFs web regenerados em public/cv/ (1 página cada); Overleaf de volta em webfalse.
+- 29/11: arquivo de verificação do Google Search Console em `public/googleb071ee7b906937b7.html` (não apagar).
+- 29/11: onda trocada por resposta ao degrau (`Wave.astro`, parâmetros zeta/wn/steps). CVs EN e FR no Overleaf com
+  as cores do site (7 linhas `\definecolor` logo após `\documentclass`, + 2 tons na lista do diagrama de bolhas);
+  PDFs web regenerados. A linha do `\webtrue`/`\webfalse` agora é a 75. Próximo passo possível: Albert Sans e a
+  resposta ao degrau em TikZ no CV.
 
 ## Plano (3 sessões de 2h por semana; detalhes de cada sessão no meu Google Agenda)
 
