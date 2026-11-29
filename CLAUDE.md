@@ -101,8 +101,11 @@ Endereço final: https://geovaaraujo.github.io (repositório público `geovaarau
 - 29/11: arquivo de verificação do Google Search Console em `public/googleb071ee7b906937b7.html` (não apagar).
 - 29/11: onda trocada por resposta ao degrau (`Wave.astro`, parâmetros zeta/wn/steps). CVs EN e FR no Overleaf com
   as cores do site (7 linhas `\definecolor` logo após `\documentclass`, + 2 tons na lista do diagrama de bolhas);
-  PDFs web regenerados. A linha do `\webtrue`/`\webfalse` agora é a 75. Próximo passo possível: Albert Sans e a
-  resposta ao degrau em TikZ no CV.
+  PDFs web regenerados.
+- 29/11: CVs EN e FR com Albert Sans no nome e nos títulos (arquivos `AlbertSans-{Regular,Medium,SemiBold}.ttf`
+  importados em cada projeto do Overleaf) e a resposta ao degrau em TikZ abaixo do cargo (`\stepresponse`, mesmos
+  parâmetros do site). Os dois projetos compilam com XeLaTeX, perto do limite de tempo do plano gratuito do Overleaf
+  (se der timeout, recompilar de novo). A linha do `\webtrue`/`\webfalse` agora é a 108.
 
 ## Plano (3 sessões de 2h por semana; detalhes de cada sessão no meu Google Agenda)
 
