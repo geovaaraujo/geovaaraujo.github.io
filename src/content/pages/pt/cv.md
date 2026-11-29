@@ -71,4 +71,4 @@ Português (língua materna), francês, inglês.
 
 ## Interesses
 
-Karatê shotokan (faixa roxa), música popular brasileira (MPB), cultura japonesa por meio dos mangás e animes.
+Fotografia, música popular brasileira (MPB) e esportes: karatê shotokan (faixa roxa), natação, corrida e academia.

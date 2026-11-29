@@ -10,7 +10,7 @@ import type { Lang } from '../site.config';
 export const ui = {
   pt: {
     'nav.projects': 'Projetos',
-    'nav.blog': 'Blog',
+    'nav.blog': 'Bancada',
     'nav.cv': 'CV',
     'nav.hobbies': 'Hobbies',
     'nav.label': 'Menu principal',
@@ -30,10 +30,12 @@ export const ui = {
     'project.links': 'Links',
     'project.back': 'Todos os projetos',
 
-    'blog.title': 'Blog',
+    'blog.title': 'Bancada',
     'blog.description': 'Artigos sobre o que estou estudando e construindo.',
     'blog.empty': 'Ainda não há artigos publicados.',
     'blog.back': 'Todos os artigos',
+
+    'hobbies.back': 'Todos os hobbies',
 
     'cv.download': 'Baixar o CV em PDF',
 
@@ -44,7 +46,7 @@ export const ui = {
 
   fr: {
     'nav.projects': 'Projets',
-    'nav.blog': 'Blog',
+    'nav.blog': 'Atelier',
     'nav.cv': 'CV',
     'nav.hobbies': 'Loisirs',
     'nav.label': 'Menu principal',
@@ -64,10 +66,12 @@ export const ui = {
     'project.links': 'Liens',
     'project.back': 'Tous les projets',
 
-    'blog.title': 'Blog',
+    'blog.title': 'Atelier',
     'blog.description': "Articles sur ce que j’étudie et ce que je construis.",
     'blog.empty': "Aucun article publié pour l’instant.",
     'blog.back': 'Tous les articles',
+
+    'hobbies.back': 'Tous les loisirs',
 
     'cv.download': 'Télécharger le CV en PDF',
 
@@ -78,7 +82,7 @@ export const ui = {
 
   en: {
     'nav.projects': 'Projects',
-    'nav.blog': 'Blog',
+    'nav.blog': 'Lab notes',
     'nav.cv': 'CV',
     'nav.hobbies': 'Hobbies',
     'nav.label': 'Main menu',
@@ -98,10 +102,12 @@ export const ui = {
     'project.links': 'Links',
     'project.back': 'All projects',
 
-    'blog.title': 'Blog',
+    'blog.title': 'Lab notes',
     'blog.description': "Articles about what I’m studying and building.",
     'blog.empty': 'No articles published yet.',
     'blog.back': 'All articles',
+
+    'hobbies.back': 'All hobbies',
 
     'cv.download': 'Download CV as PDF',
 

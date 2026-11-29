@@ -27,6 +27,11 @@ export async function getPosts(lang: Lang): Promise<CollectionEntry<'blog'>[]> {
   return all.filter((entry) => splitId(entry.id).lang === lang).sort(newestFirst);
 }
 
+export async function getHobbyPosts(lang: Lang): Promise<CollectionEntry<'hobbies'>[]> {
+  const all = await getCollection('hobbies', visible);
+  return all.filter((entry) => splitId(entry.id).lang === lang).sort(newestFirst);
+}
+
 export async function getPage(lang: Lang, name: 'home' | 'hobbies' | 'cv') {
   const all = await getCollection('pages');
   const page = all.find((entry) => entry.id === `${lang}/${name}`);
@@ -37,10 +42,11 @@ export async function getPage(lang: Lang, name: 'home' | 'hobbies' | 'cv') {
 // Para o seletor de língua nas páginas de projeto e de artigo:
 // se existir um arquivo com o MESMO NOME na outra língua, aponta para ele;
 // se não existir, aponta para a lista (ex.: /fr/projects/).
-export async function findTranslations(kind: 'projects' | 'blog', slug: string) {
+export async function findTranslations(kind: 'projects' | 'blog' | 'hobbies', slug: string) {
   const result: Partial<Record<Lang, string>> = {};
   for (const lang of langCodes) {
-    const entries = kind === 'projects' ? await getProjects(lang) : await getPosts(lang);
+    const entries =
+      kind === 'projects' ? await getProjects(lang) : kind === 'blog' ? await getPosts(lang) : await getHobbyPosts(lang);
     const exists = entries.some((entry) => splitId(entry.id).slug === slug);
     result[lang] = href(`/${lang}/${kind}/${exists ? `${slug}/` : ''}`);
   }

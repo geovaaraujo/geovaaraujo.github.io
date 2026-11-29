@@ -1,0 +1,53 @@
+---
+// HOBBIES (/pt/hobbies/ etc.). Uma seção por hobby, cada uma com o seu texto
+// e a lista dos artigos daquele hobby, do mais recente ao mais antigo.
+// Os títulos e textos das seções vêm de src/content/pages/<língua>/hobbies.md.
+// Os artigos vêm de src/content/hobbies/<língua>/ (campo "hobby" diz a seção).
+import Base from '../../../layouts/Base.astro';
+import { langCodes, type Lang } from '../../../site.config';
+import { getPage, getHobbyPosts, splitId, formatDate } from '../../../lib/content';
+import { href } from '../../../lib/paths';
+
+export function getStaticPaths() {
+  return langCodes.map((lang) => ({ params: { lang } }));
+}
+
+const lang = Astro.params.lang as Lang;
+const page = await getPage(lang, 'hobbies');
+const posts = await getHobbyPosts(lang);
+const sections = page.data.sections ?? [];
+---
+
+<Base lang={lang} title={page.data.title} description={page.data.description}>
+  <div class="wrap">
+    <header class="page-head">
+      <h1>{page.data.title}</h1>
+      {page.data.description && <p class="page-head__lead">{page.data.description}</p>}
+    </header>
+
+    {
+      sections.map((section) => {
+        const list = posts.filter((post) => post.data.hobby === section.id);
+        return (
+          <section class="hobby" id={section.id}>
+            <h2>{section.title}</h2>
+            <p class="hobby__intro">{section.intro}</p>
+            {list.length > 0 && (
+              <ul class="post-list">
+                {list.map((post) => (
+                  <li>
+                    <time datetime={post.data.date.toISOString().slice(0, 10)}>{formatDate(post.data.date, lang)}</time>
+                    <h3>
+                      <a href={href(`/${lang}/hobbies/${splitId(post.id).slug}/`)}>{post.data.title}</a>
+                    </h3>
+                    <p>{post.data.description}</p>
+                  </li>
+                ))}
+              </ul>
+            )}
+          </section>
+        );
+      })
+    }
+  </div>
+</Base>

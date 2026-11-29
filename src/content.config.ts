@@ -40,13 +40,36 @@ const blog = defineCollection({
   }),
 });
 
+// Os hobbies que têm seção na página de hobbies. Para criar um hobby novo,
+// acrescente o identificador aqui e uma seção com o mesmo "id" em hobbies.md.
+export const hobbyIds = ['fotografia', 'musica', 'esportes'] as const;
+
+// src/content/hobbies/<língua>/<nome-do-artigo>.md  (artigos sobre os hobbies)
+const hobbies = defineCollection({
+  loader: glob({ pattern: '{pt,fr,en}/*.md', base: './src/content/hobbies' }),
+  schema: ({ image }) =>
+    z.object({
+      title: z.string(),
+      description: z.string(), // uma ou duas frases; aparece na lista
+      date: z.coerce.date(),
+      hobby: z.enum(hobbyIds), // em qual seção o artigo aparece
+      cover: image().optional(),
+      coverAlt: z.string().default(''),
+      draft: z.boolean().default(false),
+    }),
+});
+
 // src/content/pages/<língua>/{home,hobbies,cv}.md  (páginas fixas)
 const pages = defineCollection({
   loader: glob({ pattern: '{pt,fr,en}/*.md', base: './src/content/pages' }),
   schema: z.object({
     title: z.string(),
     description: z.string().optional(),
+    // Só em hobbies.md: as seções da página, na ordem em que aparecem.
+    sections: z
+      .array(z.object({ id: z.enum(hobbyIds), title: z.string(), intro: z.string() }))
+      .optional(),
   }),
 });
 
-export const collections = { projects, blog, pages };
+export const collections = { projects, blog, hobbies, pages };

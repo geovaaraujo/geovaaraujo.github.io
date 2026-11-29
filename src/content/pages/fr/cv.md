@@ -71,4 +71,4 @@ Portugais (langue maternelle), français, anglais.
 
 ## Centres d’intérêt
 
-Karaté shotokan (ceinture violette), musique populaire brésilienne (MPB), culture japonaise à travers les mangas et les animés.
+Photographie, musique populaire brésilienne (MPB) et sport : karaté shotokan (ceinture violette), natation, course à pied et musculation.

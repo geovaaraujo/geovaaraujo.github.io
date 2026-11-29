@@ -71,4 +71,4 @@ Portuguese (native), French, English.
 
 ## Interests
 
-Shotokan karate (purple belt), Brazilian popular music (MPB), Japanese culture through manga and anime.
+Photography, Brazilian popular music (MPB) and sports: Shotokan karate (purple belt), swimming, running and the gym.

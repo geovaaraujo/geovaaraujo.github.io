@@ -23,8 +23,9 @@ Para desligar: `Ctrl + C` no terminal.
 | A frase grande e a apresentação da home   | `src/content/pages/<língua>/home.md`                     |
 | Um projeto                                | `src/content/projects/<língua>/<projeto>.md`             |
 | As fotos de um projeto                    | `src/content/projects/_images/<projeto>/`                |
-| Um artigo do blog                         | `src/content/blog/<língua>/<artigo>.md`                  |
-| Hobbies                                   | `src/content/pages/<língua>/hobbies.md`                  |
+| Um artigo da Bancada (blog)               | `src/content/blog/<língua>/<artigo>.md`                  |
+| Hobbies: títulos e textos das seções      | `src/content/pages/<língua>/hobbies.md`                  |
+| Um artigo sobre um hobby                  | `src/content/hobbies/<língua>/<artigo>.md`               |
 | O texto do CV                             | `src/content/pages/<língua>/cv.md`                       |
 | O PDF do CV (botão de download)           | `public/cv/cv-pt.pdf`, `cv-fr.pdf`, `cv-en.pdf`          |
 | Textos do menu e dos botões               | `src/i18n/ui.ts`                                         |
@@ -56,7 +57,9 @@ O comando `npm run build` junta tudo e gera HTML puro na pasta `dist/`. É isso 
 4. Enquanto estiver escrevendo, deixe `draft: true`: o projeto aparece no seu
    computador, mas não no site publicado.
 
-Para um artigo do blog é igual, com `src/content/blog/_modelo.md`.
+Para um artigo da Bancada (blog) é igual, com `src/content/blog/_modelo.md`.
+Para um artigo sobre um hobby, use `src/content/hobbies/_modelo.md`: o campo `hobby`
+(`fotografia`, `musica` ou `esportes`) diz em qual seção da página de hobbies ele aparece.
 
 ## Publicar
 

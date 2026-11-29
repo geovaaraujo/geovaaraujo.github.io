@@ -19,7 +19,7 @@ Endereço final: https://geovaaraujo.github.io (repositório público `geovaarau
 - Astro 7, site estático, sem backend. Conteúdo em Markdown (`src/content/`).
 - Publicação: GitHub Pages via GitHub Actions (`.github/workflows/deploy.yml`) a cada push na `main`.
 - Estrutura: `/` = escolha de língua; `/pt/`, `/fr/`, `/en/` = página inicial com
-  apresentação curta e projetos em destaque (`featured: true`). Menu: Projetos, Blog, CV, Hobbies.
+  apresentação curta e projetos em destaque (`featured: true`). Menu: Projetos, Bancada (blog; FR Atelier, EN Lab notes; endereço /blog/), CV, Hobbies.
   Hobbies ficam discretos, numa página à parte.
 - CV: página HTML por língua (`src/content/pages/<língua>/cv.md`) + botão de download
   que aparece sozinho se existir `public/cv/cv-<língua>.pdf`. O CV original em LaTeX
@@ -76,6 +76,10 @@ Endereço final: https://geovaaraujo.github.io (repositório público `geovaarau
 - 29/11: sessão 17 feita. Sitemap (`@astrojs/sitemap`) e `public/robots.txt`; imagens de
   compartilhamento em `public/og/og-<língua>.png` (1200×630) ligadas no `Head.astro`; teste no
   celular (375 px) sem problemas; 3 e-mails no rodapé (`emails` em `src/site.config.ts`).
+- 29/11: blog renomeado no menu (Bancada / Atelier / Lab notes). Hobbies agora são Fotografia,
+  Música (MPB) e Esportes (karatê, natação, corrida, academia), numa página com seções; cada
+  seção lista os artigos de `src/content/hobbies/<língua>/` (campo `hobby`). Ainda sem artigos.
+  Interesses do CV do site alinhados; o CV em PDF (Overleaf) ainda cita cultura japonesa.
 
 ## Plano (3 sessões de 2h por semana; detalhes de cada sessão no meu Google Agenda)
 
