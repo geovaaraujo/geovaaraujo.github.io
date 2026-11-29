@@ -42,8 +42,8 @@ Nous avons simulé une journée complète, avec des profils de consommation rés
 | Scénario | Diesel consommé sur la journée |
 |---|---|
 | 1. Groupe diesel seul | 275,8 L |
-| 2. Groupe diesel + panneau solaire | 246,5 L (−10,6 %) |
-| 3. Groupe diesel + panneau solaire + batterie avec MPC | **240,6 L (−12,8 %)** |
+| 2. Groupe diesel + panneau solaire | 246,5 L (−10,6 %) |
+| 3. Groupe diesel + panneau solaire + batterie avec MPC | **240,6 L (−12,8 %)** |
 
 ![Modèle de consommation de diesel sous Simulink et total de carburant consommé dans les trois scénarios](../_images/mpc-microgrid/consumo-diesel.png)
 

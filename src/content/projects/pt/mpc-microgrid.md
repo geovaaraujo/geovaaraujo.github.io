@@ -42,8 +42,8 @@ Simulamos um dia inteiro, com perfis de consumo residencial e de produção sola
 | Cenário | Diesel consumido no dia |
 |---|---|
 | 1. Só o gerador diesel | 275,8 L |
-| 2. Gerador + painel solar | 246,5 L (−10,6 %) |
-| 3. Gerador + painel solar + bateria com MPC | **240,6 L (−12,8 %)** |
+| 2. Gerador + painel solar | 246,5 L (−10,6 %) |
+| 3. Gerador + painel solar + bateria com MPC | **240,6 L (−12,8 %)** |
 
 ![Modelo de consumo de diesel no Simulink e o total de combustível consumido nos três cenários](../_images/mpc-microgrid/consumo-diesel.png)
 

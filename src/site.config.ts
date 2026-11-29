@@ -12,9 +12,13 @@ export const site = {
   // Repositório com o código deste site (link no rodapé). '' para não mostrar.
   repo: '',
 
-  // Opcional. Se preencher, o e-mail aparece no rodapé de todas as páginas.
-  // Deixe '' (vazio) para não mostrar. Lembre que o site é público.
-  email: '',
+  // E-mails que aparecem no rodapé de todas as páginas, nesta ordem.
+  // Deixe a lista vazia ([]) para não mostrar nenhum. Lembre que o site é público.
+  emails: [
+    'geova.araujo@centrale.centralelille.fr',
+    'geovamachado@alu.ufc.br',
+    'geovaaraujo.engineer@gmail.com',
+  ],
 };
 
 // Línguas do site. A ordem aqui é a ordem em que aparecem na tela.

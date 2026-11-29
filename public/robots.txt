@@ -1,0 +1,5 @@
+# Permite que todos os buscadores leiam o site e diz onde fica o sitemap.
+User-agent: *
+Allow: /
+
+Sitemap: https://geovaaraujo.github.io/sitemap-index.xml

@@ -70,6 +70,12 @@ Endereço final: https://geovaaraujo.github.io (repositório público `geovaarau
   na versão web (sem telefone e data de nascimento). Sem PDF em português.
   Para gerar a versão web: no Overleaf, linha 66, trocar `\webfalse` por `\webtrue`, recompilar,
   baixar o PDF, copiar para `public/cv/` e voltar para `\webfalse` (versão completa).
+- 29/11: título grande da home e link "Código deste site" removidos; capa do MPC trocada pelo
+  modelo da bateria no Simulink; skill `escrita-natural` instalada em `.claude/skills/` e usada
+  para revisar o texto dos 3 projetos.
+- 29/11: sessão 17 feita. Sitemap (`@astrojs/sitemap`) e `public/robots.txt`; imagens de
+  compartilhamento em `public/og/og-<língua>.png` (1200×630) ligadas no `Head.astro`; teste no
+  celular (375 px) sem problemas; 3 e-mails no rodapé (`emails` em `src/site.config.ts`).
 
 ## Plano (3 sessões de 2h por semana; detalhes de cada sessão no meu Google Agenda)
 

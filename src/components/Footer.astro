@@ -17,7 +17,7 @@ const year = new Date().getFullYear();
     <ul>
       <li><a href={site.github}>GitHub</a></li>
       <li><a href={site.linkedin}>LinkedIn</a></li>
-      {site.email && <li><a href={`mailto:${site.email}`}>{site.email}</a></li>}
+      {site.emails.map((email) => <li><a href={`mailto:${email}`}>{email}</a></li>)}
       {site.repo && <li><a href={site.repo}>{t('footer.source')}</a></li>}
     </ul>
   </div>

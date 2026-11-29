@@ -18,6 +18,13 @@ interface Props {
 const { title, description, alternates } = Astro.props;
 const pageTitle = title ? `${title} | ${site.name}` : site.name;
 const absolute = (path: string) => new URL(path, Astro.site).href;
+
+// Imagem que aparece ao compartilhar o link (1200x630, em public/og/).
+// Cada língua usa a sua; a página de escolha de língua (/) usa a em inglês.
+// Para refazer as imagens, troque os PNGs em public/og/ mantendo os nomes.
+const firstSegment = Astro.url.pathname.split('/')[1] ?? '';
+const ogLang = (langCodes as readonly string[]).includes(firstSegment) ? firstSegment : 'en';
+const ogImage = absolute(href(`/og/og-${ogLang}.png`));
 ---
 
 <meta charset="utf-8" />
@@ -35,3 +42,8 @@ const absolute = (path: string) => new URL(path, Astro.site).href;
 <meta property="og:title" content={pageTitle} />
 {description && <meta property="og:description" content={description} />}
 <meta property="og:url" content={absolute(Astro.url.pathname)} />
+<meta property="og:image" content={ogImage} />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content={site.name} />
+<meta name="twitter:card" content="summary_large_image" />
