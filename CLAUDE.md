@@ -81,8 +81,11 @@ Endereço final: https://geovaaraujo.github.io (repositório público `geovaarau
 | 04–06 | 21–22/11 | HTML/CSS essenciais; inventário de projetos; projeto 1 (texto) |
 | 07–09 | 28–29/11 | Projeto 1 completo; projeto 2; início do projeto 3 |
 | 10–12 | 05–06/12 | Projetos 3 e 4; destaques definitivos |
-| 13–15 | 12–13/12 | CV: página revisada, PDFs FR e EN, download; hobbies; rascunho do artigo 1 |
-| 16–18 | 19–20/12 | Publicar artigo 1; acabamento (celular, sitemap, imagem de compartilhamento); revisão FR/EN |
-| 19–21 | 09–10/01 | Correções; PDF do CV gerado automaticamente; link do site no CV (meta: 15/01/2027) |
+| 13–14 | 22/11 | CV: página revisada, PDFs FR e EN, download (feitas) |
+| 15 | 23/11 | Hobbies; rascunho do artigo 1 |
+| 16 | 23/11 | Publicar artigo 1 |
+| 17–18 | 24/11 | Acabamento (celular, sitemap, imagem de compartilhamento); revisão FR/EN e pedido de opinião |
+| 20 | 27/11 | PDF do CV gerado automaticamente (decidir se o .tex entra no repositório) |
+| 19, 21 | 29/11 | Correções a partir das opiniões; checagem final (meta original: 15/01/2027) |
 
 Atualize a seção "Estado atual" quando uma sessão terminar.
