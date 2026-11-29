@@ -29,11 +29,11 @@ Um Arduino Mega com shield RAMPS e drivers A4988 comanda os quatro motores de pa
 
 ## O que eu fiz
 
-- **Experimento de luminosidade**: 15 plantas no canteiro, 4 cadastradas no sistema e 11 folhas fazendo o papel de ervas daninhas, com detecções registradas às 10 h, ao meio-dia e às 14 h durante 8 dias seguidos.
-- **Teste de corpos estranhos**, a parte em que mais trabalhei: imprimi em 3D lagartos e sapos, pintados de verde e espalhados pelo canteiro, para ver se o algoritmo os confundia com ervas daninhas. Foram 40 rodadas de detecção.
-- **Visão computacional em Python**: trabalhei no processamento das imagens da câmera para esse teste e participei da implementação da lógica nova de detecção (veja os resultados abaixo).
-- **Coleta de imagens**: fotografei o canteiro e as detecções ao longo dos testes, para a análise dos resultados.
-- **Manutenção da eletrônica**: mantive funcionando a caixa de controle, os motores, os sensores e os periféricos durante as semanas de testes.
+- Experimento de luminosidade: 15 plantas no canteiro, 4 cadastradas no sistema e 11 folhas fazendo o papel de ervas daninhas, com detecções registradas às 10 h, ao meio-dia e às 14 h durante 8 dias seguidos.
+- Teste de corpos estranhos, a parte em que mais trabalhei: imprimi em 3D lagartos e sapos, pintados de verde e espalhados pelo canteiro, para ver se o algoritmo os confundia com ervas daninhas. Foram 40 rodadas de detecção.
+- Visão computacional em Python: trabalhei no processamento das imagens da câmera para esse teste e participei da implementação da lógica nova de detecção (veja os resultados abaixo).
+- Coleta de imagens: fotografei o canteiro e as detecções ao longo dos testes, para a análise dos resultados.
+- Manutenção da eletrônica: mantive funcionando a caixa de controle, os motores, os sensores e os periféricos durante as semanas de testes.
 
 ![Imagem da câmera do robô sobre o canteiro: círculos verdes marcam onde as sementes foram plantadas e círculos vermelhos marcam as ervas daninhas detectadas](../_images/farmbot/deteccao.png)
 
@@ -41,8 +41,8 @@ Um Arduino Mega com shield RAMPS e drivers A4988 comanda os quatro motores de pa
 
 Os experimentos mostraram os limites do algoritmo original de detecção:
 
-- **Luz do dia**: a eficácia ficou entre 62,5 % e 68,2 % conforme o horário. O algoritmo detectava ervas daninhas demais, por causa de sombras, do reflexo do sol e da imagem achatada da câmera.
-- **Corpos estranhos**: a eficácia caiu para 40 %. O algoritmo não sabia distinguir uma erva daninha de um objeto verde qualquer.
+- Luz do dia: a eficácia ficou entre 62,5 % e 68,2 % conforme o horário. O algoritmo detectava ervas daninhas demais, por causa de sombras, do reflexo do sol e da imagem achatada da câmera.
+- Corpos estranhos: a eficácia caiu para 40 %. O algoritmo não sabia distinguir uma erva daninha de um objeto verde qualquer.
 
 A partir desses resultados, propusemos uma lógica nova, que compara a posição dos objetos entre duas passagens da câmera: uma erva daninha cresce no mesmo lugar, um inseto se move. Participei da implementação dessa lógica em Python. Com ela, a eficácia no teste de corpos estranhos subiu de 40 % para **72,5 %**.
 

@@ -29,11 +29,11 @@ Une carte Arduino Mega avec un shield RAMPS et des drivers A4988 commande les qu
 
 ## Ce que j’ai fait
 
-- **Expérience sur la luminosité** : 15 plantes dans le bac, dont 4 enregistrées dans le système et 11 feuilles jouant le rôle de mauvaises herbes, avec des détections relevées à 10 h, à midi et à 14 h pendant 8 jours consécutifs.
-- **Test des corps étrangers**, la partie sur laquelle j’ai le plus travaillé : j’ai imprimé en 3D des lézards et des grenouilles, peints en vert et répartis dans le bac, pour voir si l’algorithme les confondait avec des mauvaises herbes. Au total, 40 séries de détection.
-- **Vision par ordinateur en Python** : j’ai travaillé sur le traitement des images de la caméra pour ce test et participé à l’implémentation de la nouvelle logique de détection (voir les résultats ci-dessous).
-- **Collecte d’images** : j’ai photographié le bac et les détections tout au long des essais, pour l’analyse des résultats.
-- **Maintenance de l’électronique** : j’ai maintenu en état de marche le boîtier de commande, les moteurs, les capteurs et les périphériques pendant les semaines d’essais.
+- Expérience sur la luminosité : 15 plantes dans le bac, dont 4 enregistrées dans le système et 11 feuilles jouant le rôle de mauvaises herbes, avec des détections relevées à 10 h, à midi et à 14 h pendant 8 jours consécutifs.
+- Test des corps étrangers, la partie sur laquelle j’ai le plus travaillé : j’ai imprimé en 3D des lézards et des grenouilles, peints en vert et répartis dans le bac, pour voir si l’algorithme les confondait avec des mauvaises herbes. Au total, 40 séries de détection.
+- Vision par ordinateur en Python : j’ai travaillé sur le traitement des images de la caméra pour ce test et participé à l’implémentation de la nouvelle logique de détection (voir les résultats ci-dessous).
+- Collecte d’images : j’ai photographié le bac et les détections tout au long des essais, pour l’analyse des résultats.
+- Maintenance de l’électronique : j’ai maintenu en état de marche le boîtier de commande, les moteurs, les capteurs et les périphériques pendant les semaines d’essais.
 
 ![Image de la caméra du robot au-dessus du bac : les cercles verts marquent l’emplacement des semis et les cercles rouges les mauvaises herbes détectées](../_images/farmbot/deteccao.png)
 
@@ -41,8 +41,8 @@ Une carte Arduino Mega avec un shield RAMPS et des drivers A4988 commande les qu
 
 Les expériences ont montré les limites de l’algorithme de détection d’origine :
 
-- **Lumière du jour** : l’efficacité variait entre 62,5 % et 68,2 % selon l’heure. L’algorithme détectait trop de mauvaises herbes, à cause des ombres, des reflets du soleil et de l’image aplatie de la caméra.
-- **Corps étrangers** : l’efficacité tombait à 40 %. L’algorithme ne savait pas distinguer une mauvaise herbe d’un objet vert quelconque.
+- Lumière du jour : l’efficacité variait entre 62,5 % et 68,2 % selon l’heure. L’algorithme détectait trop de mauvaises herbes, à cause des ombres, des reflets du soleil et de l’image aplatie de la caméra.
+- Corps étrangers : l’efficacité tombait à 40 %. L’algorithme ne savait pas distinguer une mauvaise herbe d’un objet vert quelconque.
 
 À partir de ces résultats, nous avons proposé une nouvelle logique, qui compare la position des objets entre deux passages de la caméra : une mauvaise herbe pousse au même endroit, un insecte se déplace. J’ai participé à son implémentation en Python. Avec elle, l’efficacité lors du test des corps étrangers est passée de 40 % à **72,5 %**.
 

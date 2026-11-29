@@ -31,9 +31,9 @@ Um primeiro MPC que só minimizava o desvio de frequência quase não agia: como
 
 Os modelos do gerador diesel e do controle droop vieram prontos da disciplina. A minha parte foi o controlador:
 
-- **Formulação do MPC**: modelo da dinâmica da frequência a partir da equação de oscilação (swing equation), predição ao longo do horizonte e função de custo com pesos para o desvio de frequência e para o esforço da bateria.
-- **Solução numérica**: como o `quadprog` é difícil de usar dentro de um bloco MATLAB Function, o problema de otimização é resolvido a cada passo por gradiente projetado, com as restrições de potência aplicadas por saturação.
-- **Implementação no Simulink**: o bloco da bateria com o modelo do SoC, o MPC e o droop, integrado à simulação completa dos três cenários comparados.
+- Formulação do MPC: modelo da dinâmica da frequência a partir da equação de oscilação (swing equation), predição ao longo do horizonte e função de custo com pesos para o desvio de frequência e para o esforço da bateria.
+- Solução numérica: como o `quadprog` é difícil de usar dentro de um bloco MATLAB Function, o problema de otimização é resolvido a cada passo por gradiente projetado, com as restrições de potência aplicadas por saturação.
+- Implementação no Simulink: o bloco da bateria com o modelo do SoC, o MPC e o droop, integrado à simulação completa dos três cenários comparados.
 
 ## Resultados
 
@@ -47,8 +47,8 @@ Simulamos um dia inteiro, com perfis de consumo residencial e de produção sola
 
 ![Modelo de consumo de diesel no Simulink e o total de combustível consumido nos três cenários](../_images/mpc-microgrid/consumo-diesel.png)
 
-- **Frequência**: só com o droop, sobrava um erro permanente de cerca de 0,32 Hz. Com o MPC, o desvio caiu para cerca de 0,25 Hz: uma melhora real, mas parcial.
-- **Bateria**: o SoC ficou dentro dos limites ao longo de todo o dia.
+- Frequência: só com o droop, sobrava um erro permanente de cerca de 0,32 Hz. Com o MPC, o desvio caiu para cerca de 0,25 Hz, sem chegar a zero.
+- Bateria: o SoC ficou dentro dos limites ao longo de todo o dia.
 
 ![Resultados de um dia simulado com MPC e droop: potência da bateria, desvio de frequência estável em torno de 0,25 Hz, potência do gerador abaixo de 28 kW e SoC caindo de 0,40 para cerca de 0,32](../_images/mpc-microgrid/resultados-dia.png)
 
@@ -56,6 +56,6 @@ O professor gostou muito do trabalho, e o projeto foi aprovado com nota A+.
 
 ## O que eu aprendi
 
-- Que um controlador "ótimo" no papel pode não fazer nada na prática: foi preciso entender por que o primeiro MPC ficava parado para chegar à estrutura em dois níveis.
+- Entender por que o primeiro MPC quase não agia (o droop do gerador já corrigia a maior parte do desvio) foi o que levou à estrutura em dois níveis.
 - Levar uma formulação matemática de otimização para um bloco que roda a cada passo de simulação, com um método de solução simples e confiável.
 - Os limites do resultado: ainda sobra um erro de frequência, que um ajuste dos pesos do MPC poderia reduzir. E a gestão do SoC só impede que a bateria se descarregue demais. Na simulação, ele caiu de 0,40 para cerca de 0,32 ao longo do dia. Os próximos passos seriam dar mais peso ao SoC para forçar a recarga, limitar a velocidade de carga e descarga e estender o controle a várias baterias (MPC distribuído).

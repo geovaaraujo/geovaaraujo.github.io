@@ -31,9 +31,9 @@ Un premier MPC qui minimisait seulement l’écart de fréquence n’agissait pr
 
 Les modèles du groupe diesel et du droop control étaient fournis par l’électif. Ma partie était la commande :
 
-- **Formulation du MPC** : modèle de la dynamique de la fréquence à partir de l’équation d’oscillation (swing equation), prédiction sur l’horizon et fonction de coût avec des poids sur l’écart de fréquence et sur l’effort de la batterie.
-- **Résolution numérique** : comme `quadprog` est difficile à utiliser dans un bloc MATLAB Function, le problème d’optimisation est résolu à chaque pas par gradient projeté, avec les contraintes de puissance appliquées par saturation.
-- **Implémentation sous Simulink** : le bloc batterie avec le modèle du SoC, le MPC et le droop, intégré à la simulation complète des trois scénarios comparés.
+- Formulation du MPC : modèle de la dynamique de la fréquence à partir de l’équation d’oscillation (swing equation), prédiction sur l’horizon et fonction de coût avec des poids sur l’écart de fréquence et sur l’effort de la batterie.
+- Résolution numérique : comme `quadprog` est difficile à utiliser dans un bloc MATLAB Function, le problème d’optimisation est résolu à chaque pas par gradient projeté, avec les contraintes de puissance appliquées par saturation.
+- Implémentation sous Simulink : le bloc batterie avec le modèle du SoC, le MPC et le droop, intégré à la simulation complète des trois scénarios comparés.
 
 ## Résultats
 
@@ -47,8 +47,8 @@ Nous avons simulé une journée complète, avec des profils de consommation rés
 
 ![Modèle de consommation de diesel sous Simulink et total de carburant consommé dans les trois scénarios](../_images/mpc-microgrid/consumo-diesel.png)
 
-- **Fréquence** : avec le droop seul, il restait une erreur statique d’environ 0,32 Hz. Avec le MPC, l’écart est descendu à environ 0,25 Hz : une amélioration réelle, mais partielle.
-- **Batterie** : le SoC est resté dans ses limites toute la journée.
+- Fréquence : avec le droop seul, il restait une erreur statique d’environ 0,32 Hz. Avec le MPC, l’écart est descendu à environ 0,25 Hz, sans atteindre zéro.
+- Batterie : le SoC est resté dans ses limites toute la journée.
 
 ![Résultats d’une journée simulée avec MPC et droop : puissance de la batterie, écart de fréquence stable autour de 0,25 Hz, puissance du générateur sous 28 kW et SoC passant de 0,40 à environ 0,32](../_images/mpc-microgrid/resultados-dia.png)
 
@@ -56,6 +56,6 @@ Le professeur a beaucoup apprécié le travail, et le projet a été validé ave
 
 ## Ce que j’ai appris
 
-- Qu’une commande « optimale » sur le papier peut ne rien faire en pratique : il a fallu comprendre pourquoi le premier MPC restait inactif pour aboutir à la structure à deux niveaux.
+- Comprendre pourquoi le premier MPC agissait à peine (le droop du générateur corrigeait déjà la plus grande partie de l’écart) : c’est ce qui a mené à la structure à deux niveaux.
 - Passer d’une formulation mathématique d’optimisation à un bloc qui s’exécute à chaque pas de simulation, avec une méthode de résolution simple et fiable.
 - Les limites du résultat : il reste une erreur de fréquence, qu’un réglage des poids du MPC pourrait réduire. Et la gestion du SoC empêche seulement la batterie de trop se décharger. En simulation, il est passé de 0,40 à environ 0,32 sur la journée. Les prochaines étapes seraient de donner plus de poids au SoC pour forcer la recharge, de limiter la vitesse de charge et de décharge et d’étendre la commande à plusieurs batteries (MPC distribué).

@@ -31,9 +31,9 @@ A first MPC that only minimised the frequency deviation barely acted: since the 
 
 The diesel generator and droop control models were provided by the course. My part was the controller:
 
-- **MPC formulation**: a model of the frequency dynamics derived from the swing equation, prediction over the horizon, and a cost function weighting the frequency deviation and the battery effort.
-- **Numerical solution**: since `quadprog` is hard to use inside a MATLAB Function block, the optimisation problem is solved at each step by projected gradient descent, with the power constraints enforced by clipping.
-- **Simulink implementation**: the battery block with the SoC model, the MPC and the droop, integrated into the full simulation of the three compared scenarios.
+- MPC formulation: a model of the frequency dynamics derived from the swing equation, prediction over the horizon, and a cost function weighting the frequency deviation and the battery effort.
+- Numerical solution: since `quadprog` is hard to use inside a MATLAB Function block, the optimisation problem is solved at each step by projected gradient descent, with the power constraints enforced by clipping.
+- Simulink implementation: the battery block with the SoC model, the MPC and the droop, integrated into the full simulation of the three compared scenarios.
 
 ## Results
 
@@ -47,8 +47,8 @@ We simulated a full day, with residential load and solar production profiles, in
 
 ![Diesel consumption model in Simulink and total fuel used in the three scenarios](../_images/mpc-microgrid/consumo-diesel.png)
 
-- **Frequency**: with droop alone, a steady-state error of about 0.32 Hz remained. With the MPC, the deviation dropped to about 0.25 Hz: a real but partial improvement.
-- **Battery**: the SoC stayed within its limits throughout the day.
+- Frequency: with droop alone, a steady-state error of about 0.32 Hz remained. With the MPC, the deviation dropped to about 0.25 Hz, without reaching zero.
+- Battery: the SoC stayed within its limits throughout the day.
 
 ![Results of a simulated day with MPC and droop: battery power, frequency deviation steady at around 0.25 Hz, generator power below 28 kW and SoC falling from 0.40 to about 0.32](../_images/mpc-microgrid/resultados-dia.png)
 
@@ -56,6 +56,6 @@ The professor was very pleased with the work, and the project was graded A+.
 
 ## What I learned
 
-- That a controller that is "optimal" on paper can do nothing in practice: we had to understand why the first MPC stayed idle to arrive at the two-level structure.
+- Working out why the first MPC barely acted (the generator's droop already corrected most of the deviation) is what led to the two-level structure.
 - Turning a mathematical optimisation problem into a block that runs at every simulation step, with a simple and reliable solution method.
 - The limits of the result: a frequency error remains, which tuning the MPC weights could reduce. And SoC management only keeps the battery from discharging too far. In simulation, it fell from 0.40 to about 0.32 over the day. Next steps would be to weight the SoC more heavily to force recharging, limit charge and discharge rates, and extend the control to several batteries (distributed MPC).
