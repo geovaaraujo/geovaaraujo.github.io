@@ -6,8 +6,8 @@ period: April 2026
 context: Smart Grid elective, École Centrale de Lille
 role: MPC formulation and Simulink implementation (team of two)
 tech: [MATLAB, Simulink, Model predictive control (MPC), Droop control]
-cover: ../_images/mpc-microgrid/arquitetura.png
-coverAlt: 'Microgrid architecture: a 128 kW diesel generator, a photovoltaic panel, a 50 kW / 262 kWh battery and a residential load, coordinated by the MPC based on the battery state of charge and droop control'
+cover: ../_images/mpc-microgrid/simulink-bateria.png
+coverAlt: 'Battery model in Simulink: the mpc_battery block takes the frequency deviation, the SoC and the solar and load power, and its output is added to the droop control output to compute the battery power and state of charge'
 featured: true
 draft: false
 ---
@@ -15,6 +15,8 @@ draft: false
 Final project of the Smart Grid elective at École Centrale de Lille, done with Ana Letícia Alves and supervised by Professor Bruno François.
 
 In an isolated microgrid, a diesel generator sets the 50 Hz frequency but reacts slowly to load changes. The solar panel adds energy, but its output is intermittent and it does not help hold the frequency. The battery responds within milliseconds and can offset these imbalances, as long as its state of charge (SoC) is managed well. The goal was to design a model predictive controller (MPC) for the battery that would keep the frequency close to 50 Hz, respect the SoC limits and cut diesel consumption.
+
+![Microgrid architecture: a 128 kW diesel generator, a photovoltaic panel, a 50 kW / 262 kWh battery and a residential load, coordinated by the MPC based on the battery state of charge and droop control](../_images/mpc-microgrid/arquitetura.png)
 
 ## The strategy
 

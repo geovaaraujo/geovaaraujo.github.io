@@ -6,8 +6,8 @@ period: Abril de 2026
 context: Eletiva Smart Grid, École Centrale de Lille
 role: Formulação do MPC e implementação no Simulink (trabalho em dupla)
 tech: [MATLAB, Simulink, Controle preditivo (MPC), Droop control]
-cover: ../_images/mpc-microgrid/arquitetura.png
-coverAlt: 'Arquitetura da microrrede: gerador diesel de 128 kW, painel fotovoltaico, bateria de 50 kW / 262 kWh e carga residencial, coordenados pelo MPC a partir do estado de carga da bateria e do controle droop'
+cover: ../_images/mpc-microgrid/simulink-bateria.png
+coverAlt: 'Modelo da bateria no Simulink: o bloco mpc_battery recebe o desvio de frequência, o SoC e as potências solar e da carga, e soma sua saída à do controle droop para calcular a potência da bateria e o estado de carga'
 featured: true
 draft: false
 ---
@@ -15,6 +15,8 @@ draft: false
 Projeto final da eletiva Smart Grid da École Centrale de Lille, feito em dupla com Ana Letícia Alves e orientado pelo professor Bruno François.
 
 Numa microrrede isolada, um gerador diesel define a frequência de 50 Hz, mas responde devagar às variações de carga. O painel solar ajuda na energia, mas produz de forma intermitente e não ajuda a segurar a frequência. A bateria responde em milissegundos e pode compensar esses desequilíbrios, desde que seu estado de carga (SoC) seja bem gerido. O objetivo era projetar um controlador preditivo (MPC) para a bateria que mantivesse a frequência perto de 50 Hz, respeitasse os limites do SoC e reduzisse o consumo de diesel.
+
+![Arquitetura da microrrede: gerador diesel de 128 kW, painel fotovoltaico, bateria de 50 kW / 262 kWh e carga residencial, coordenados pelo MPC a partir do estado de carga da bateria e do controle droop](../_images/mpc-microgrid/arquitetura.png)
 
 ## A estratégia
 

@@ -6,8 +6,8 @@ period: Avril 2026
 context: Électif Smart Grid, École Centrale de Lille
 role: Formulation du MPC et implémentation sous Simulink (travail en binôme)
 tech: [MATLAB, Simulink, Commande prédictive (MPC), Droop control]
-cover: ../_images/mpc-microgrid/arquitetura.png
-coverAlt: "Architecture du micro-réseau : groupe diesel de 128 kW, panneau photovoltaïque, batterie de 50 kW / 262 kWh et charge résidentielle, coordonnés par le MPC à partir de l’état de charge de la batterie et du droop control"
+cover: ../_images/mpc-microgrid/simulink-bateria.png
+coverAlt: "Modèle de la batterie sous Simulink : le bloc mpc_battery reçoit l’écart de fréquence, le SoC et les puissances solaire et de la charge, et sa sortie s’ajoute à celle du droop control pour calculer la puissance de la batterie et son état de charge"
 featured: true
 draft: false
 ---
@@ -15,6 +15,8 @@ draft: false
 Projet final de l’électif Smart Grid de l’École Centrale de Lille, réalisé en binôme avec Ana Letícia Alves et encadré par Bruno François.
 
 Dans un micro-réseau isolé, un groupe diesel impose la fréquence de 50 Hz, mais réagit lentement aux variations de charge. Le panneau solaire apporte de l’énergie, mais produit de façon intermittente et n’aide pas à tenir la fréquence. La batterie réagit en quelques millisecondes et peut compenser ces déséquilibres, à condition que son état de charge (SoC) soit bien géré. L’objectif était de concevoir une commande prédictive (MPC) pour la batterie qui maintienne la fréquence proche de 50 Hz, respecte les limites du SoC et réduise la consommation de diesel.
+
+![Architecture du micro-réseau : groupe diesel de 128 kW, panneau photovoltaïque, batterie de 50 kW / 262 kWh et charge résidentielle, coordonnés par le MPC à partir de l’état de charge de la batterie et du droop control](../_images/mpc-microgrid/arquitetura.png)
 
 ## La stratégie
 
