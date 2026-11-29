@@ -32,7 +32,7 @@ One video after another, I got interested in so-called *recipes*. The idea is th
 
 [![Bicycle standing on the grass of a park in the shade of trees, with people sitting near a lake](../_images/camera-recipe/dazzcam-bicicleta.jpg)](/fotos/camera-recipe/dazzcam-bicicleta.jpg)
 
-<figcaption>Lakeside park</figcaption>
+<figcaption>Parc du Héron, Villeneuve-d’Ascq</figcaption>
 </figure>
 
 </div>

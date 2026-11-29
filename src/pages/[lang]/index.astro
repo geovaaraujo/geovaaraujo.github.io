@@ -26,6 +26,7 @@ const featured = (await getProjects(lang)).filter((project) => project.data.feat
 
 <Base lang={lang} description={home.data.description}>
   <section class="hero wrap">
+    <h1 class="visually-hidden">{site.name}</h1>
     <Wave />
     <div class="hero__intro">
       <Content />

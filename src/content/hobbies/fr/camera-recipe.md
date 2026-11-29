@@ -32,7 +32,7 @@ De vidéo en vidéo, j’ai commencé à m’intéresser à ce qu’on appelle l
 
 [![Vélo garé sur l’herbe d’un parc, à l’ombre des arbres, avec des gens assis près d’un lac](../_images/camera-recipe/dazzcam-bicicleta.jpg)](/fotos/camera-recipe/dazzcam-bicicleta.jpg)
 
-<figcaption>Parc au bord du lac</figcaption>
+<figcaption>Parc du Héron, Villeneuve-d’Ascq</figcaption>
 </figure>
 
 </div>

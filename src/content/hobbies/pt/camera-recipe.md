@@ -32,7 +32,7 @@ Vídeo vai, vídeo vem, eu comecei a me interessar pelas chamadas *recipes*. A i
 
 [![Bicicleta parada na grama de um parque, à sombra das árvores, com pessoas sentadas perto de um lago](../_images/camera-recipe/dazzcam-bicicleta.jpg)](/fotos/camera-recipe/dazzcam-bicicleta.jpg)
 
-<figcaption>Parque à beira do lago</figcaption>
+<figcaption>Parc du Héron, Villeneuve-d’Ascq</figcaption>
 </figure>
 
 </div>

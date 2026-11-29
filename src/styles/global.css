@@ -840,3 +840,13 @@ img {
 .gate .wave {
   margin-bottom: 0;
 }
+
+/* Texto que só leitores de tela e o Google "veem" (ex.: o título h1 da home) */
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}

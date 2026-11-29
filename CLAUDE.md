@@ -88,6 +88,12 @@ Endereço final: https://geovaaraujo.github.io (repositório público `geovaarau
 - 29/11: fotos dos artigos abrem ampliadas ao clicar (`src/components/Lightbox.astro`, só nos artigos de hobby).
   Originais em `public/fotos/<pasta>/` (resolução cheia, sem EXIF); no Markdown a imagem leva link para eles.
   Legendas com `<figure>`/`<figcaption>`. Legenda da bicicleta ("Parque à beira do lago") é genérica.
+- 29/11: legenda da bicicleta = Parc du Héron. Rascunhos EDF e flyback APAGADOS (não serão usados; o
+  estágio na EDF continua só no CV) e capas antigas sem uso removidas. h1 invisível na home (`.visually-hidden`).
+  Revisão FR/EN, opiniões e checagem final (sessões 18, 19, 21) feitas e aprovadas. Bancada sem artigos
+  por enquanto (escrevo quando tiver tema); sem novos projetos por enquanto. Guia para um chat só de
+  publicação em `.claude/guia-publicacao.md` (fora do Git). Pendentes: nome em português para "Hobbies",
+  correções do CV no Overleaf, repensar a estrutura do CV (sessão 20).
 
 ## Plano (3 sessões de 2h por semana; detalhes de cada sessão no meu Google Agenda)
 
