@@ -12,7 +12,7 @@ export const ui = {
     'nav.projects': 'Projetos',
     'nav.blog': 'Bancada',
     'nav.cv': 'CV',
-    'nav.hobbies': 'Hobbies',
+    'nav.hobbies': 'Passatempos',
     'nav.label': 'Menu principal',
     'lang.label': 'Mudar de língua',
     'skip': 'Pular para o conteúdo',
@@ -35,7 +35,7 @@ export const ui = {
     'blog.empty': 'Ainda não há artigos publicados.',
     'blog.back': 'Todos os artigos',
 
-    'hobbies.back': 'Todos os hobbies',
+    'hobbies.back': 'Todos os passatempos',
     'photo.viewer': 'Foto ampliada',
     'photo.close': 'Fechar',
     'photo.original': 'Abrir o arquivo original',

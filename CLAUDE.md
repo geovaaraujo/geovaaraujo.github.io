@@ -79,7 +79,7 @@ Endereço final: https://geovaaraujo.github.io (repositório público `geovaarau
 - 29/11: blog renomeado no menu (Bancada / Atelier / Lab notes). Hobbies agora são Fotografia,
   Música (MPB) e Esportes (karatê, natação, corrida, academia), numa página com seções; cada
   seção lista os artigos de `src/content/hobbies/<língua>/` (campo `hobby`). Ainda sem artigos.
-  Interesses do CV do site alinhados; o CV em PDF (Overleaf) ainda cita cultura japonesa.
+  Interesses do CV do site alinhados.
 - 29/11: primeiro artigo de hobby publicado nas 3 línguas: `src/content/hobbies/<língua>/camera-recipe.md`
   (fotografia, X-T100 e recipe Classic Chrome, 10 fotos). Eu escrevo; o Claude só corrige gramática e
   manda sugestões de concordância/sentido para eu aprovar. Estilos novos em `global.css`: `.gallery`
@@ -92,8 +92,11 @@ Endereço final: https://geovaaraujo.github.io (repositório público `geovaarau
   estágio na EDF continua só no CV) e capas antigas sem uso removidas. h1 invisível na home (`.visually-hidden`).
   Revisão FR/EN, opiniões e checagem final (sessões 18, 19, 21) feitas e aprovadas. Bancada sem artigos
   por enquanto (escrevo quando tiver tema); sem novos projetos por enquanto. Guia para um chat só de
-  publicação em `.claude/guia-publicacao.md` (fora do Git). Pendentes: nome em português para "Hobbies",
-  correções do CV no Overleaf, repensar a estrutura do CV (sessão 20).
+  publicação em `.claude/guia-publicacao.md` (fora do Git). Pendente:
+  repensar a estrutura do CV (sessão 20).
+- 29/11: "Hobbies" virou "Passatempos" em PT (menu, título, link; endereço continua /hobbies/). CVs EN V5 e FR V5
+  no Overleaf: cultura japonesa trocada por fotografia, esportes atualizados, "École" e "en 1re année"
+  corrigidos no FR; PDFs web regenerados em public/cv/ (1 página cada); Overleaf de volta em webfalse.
 
 ## Plano (3 sessões de 2h por semana; detalhes de cada sessão no meu Google Agenda)
 

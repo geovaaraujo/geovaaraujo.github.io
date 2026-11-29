@@ -1,5 +1,5 @@
 ---
-title: Hobbies
+title: Passatempos
 description: O que eu faço fora da engenharia.
 sections:
   - id: fotografia
